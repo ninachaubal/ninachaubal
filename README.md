@@ -1,21 +1,14 @@
-### Hi there 👋
+### Hi, I'm Nina.
 
-<!--
-**ninachaubal/ninachaubal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+These are the logs from the voyages of my homelab through the latent space.
 
-Here are some ideas to get you started:
+#### Weight Space Programming & Model Synthesis
+- **[`mvm`](https://github.com/ninachaubal/mvm)** — Model Vending Machine: spec-to-weight synthesis, orthogonal model growth, and AutoLoRAs on Theta-3B. ([Hugging Face](https://huggingface.co/ninachaubal/mvm-theta3b) · [Tangled](https://tangled.org/ninachaubal.com/mvm))
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+#### Local Inference & Weight Compression
+- **[`drinkme`](https://github.com/ninachaubal/drinkme)** — Local LLM server running BF16 models from losslessly compressed weights with custom ROCm, CUDA, and MLX kernels. ([Benchmarks](https://drinkme.petrichor.wtf) · [Tangled](https://tangled.org/ninachaubal.com/drinkme))
 
+---
 
-[![Nina Chaubal's GitHub stats](https://github-readme-stats.vercel.app/api?username=ninachaubal&count_private=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[Hugging Face](https://huggingface.co/ninachaubal) · [Tangled](https://tangled.org/ninachaubal.com) · [LinkedIn](https://www.linkedin.com/in/ninachaubal/) · [Sifa](https://sifa.id/p/ninachaubal.com) · [Bluesky](https://bsky.app/profile/ninachaubal.com) · [npm](https://www.npmjs.com/~ninachaubal)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ninachaubal&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
--->
