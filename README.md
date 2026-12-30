@@ -7,6 +7,7 @@ These are the logs from the voyages of my homelab through the latent space.
 
 #### Local Inference & Weight Compression
 - **[`drinkme`](https://github.com/ninachaubal/drinkme)** — Local LLM server running BF16 models from losslessly compressed weights with custom ROCm, CUDA, and MLX kernels. ([Benchmarks](https://drinkme.petrichor.wtf) · [Tangled](https://tangled.org/ninachaubal.com/drinkme))
+- **[`inkpot`](https://github.com/ninachaubal/inkpot)** — All-Rust Apple Silicon / Metal inference engine and TUI studio with zero-step BF16 weight-space persona synthesis for Inkling-2-Mini. ([Tangled](https://tangled.org/ninachaubal.com/inkpot))
 
 ---
 
